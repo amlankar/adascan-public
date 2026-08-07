@@ -16,8 +16,8 @@ This repository contains the source code for the paper [Adascan: Adaptive Scan P
 * Run preprocessing script to create npz files required for training/testing (directory created to be passed using -data_dir)
 
 ### Training from scratch
-* [RGB training] Download VGG numpy files from [here](https://mega.nz/#!YU1FWJrA!O1ywiCS2IiOlUCtCpI6HTJOMrneN-Qdv3ywQP5poecM) (to be passed using -vgg_npy_path)
-* [Optical Flow training] Download the pre-trained caffe models for flow from [here](https://github.com/yjxiong/caffe/tree/action_recog/models/action_recognition) and convert them using [this](https://github.com/ethereon/caffe-tensorflow) tool to numpy files
+* [RGB training] Download VGG numpy files from [here](https://www.cs.toronto.edu/~frossard/download/vgg_16.npy) (to be passed using -vgg_npy_path)
+* [Optical Flow training] Download the pre-trained caffe models for flow from [here](https://github.com/yjxiong/caffe/tree/action_recog/models/action_recognition) and convert them to TensorFlow weights using [this](https://github.com/taekyung/caffe-tensorflow) tool to numpy files
 * Edit sample_train.sh and run
 
 ### Testing pre-trained models or self-trained models
